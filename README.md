@@ -1,6 +1,6 @@
 # Öğrenme Günlüğüm
 
-Bu depoda derslerde ve bireysel çalışmalarımda yeni öğrendiğim konuları kısa notlar ve örneklerle düzenli olarak kayıt altına alıyorum. Her not, konunun temel mantığını ve somut bir uygulamasını içermektedir.
+Bu depoyu derste ve çalışırken yeni öğrendiğim konuları unutmamak için kısa notlar halinde tutmak amacıyla açtım. Konuları kendi anladığım şekilde basit örneklerle yazacağım.
 
 ## Notlar
 
